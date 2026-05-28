@@ -3,7 +3,7 @@
 **学号**：3125009475  
 **姓名**：吴建龙  
 **选择路径**：路径2（生成 PNG 图片）  
-**GitHub 仓库**：https://github.com/你的用户名/仓库名
+**GitHub 仓库**：https://github.com/lobeynormy-del/ai-hw-briefing
 
 
 ## 项目简介

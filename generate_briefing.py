@@ -203,7 +203,7 @@ with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
 print("JSON 已保存")
 
 # =========================================================
-# 模块4：信息图生成（合并行 + 增大字体）
+# 模块4：信息图生成
 # =========================================================
 plt.rcParams['font.sans-serif'] = [
     'Microsoft YaHei',
@@ -250,7 +250,7 @@ levels = ["Hardware", "Algorithm", "Application"]
 positions = [3.2, 9, 14.8]
 titles_zh = {"Hardware": "硬件层", "Algorithm": "算法层", "Application": "应用层"}
 
-# 卡片高度从3.6降到2.8（因为5项单行，每项0.45，总高~2.25+标题0.6）
+# 卡片高度2.8（因为5项单行，每项0.45，总高~2.25+标题0.6）
 card_height = 2.8
 card_y_start = 5.0   # 原4.5上调0.5，避免与核心愿景框重叠
 title_rect_y = card_y_start + card_height - 0.6  # 标题栏位于卡片顶部
